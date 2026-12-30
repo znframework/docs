@@ -1,6 +1,8 @@
-# ZN Framework Rehberleri
+# ZN Framework Rehberleri / Guides
 
 Sık yapılan işler için kısa, kopyalayıp kullanılabilir örnekler. Ayrıntılı dokümantasyon: [docs.znframework.com](https://docs.znframework.com)
+
+Short examples for common tasks that you can copy and use. The [English guides](#english) are below the Turkish ones.
 
 ## Türkçe
 
@@ -19,3 +21,21 @@ Sık yapılan işler için kısa, kopyalayıp kullanılabilir örnekler. Ayrınt
 13. [Ajax ve JSON](tr/13-AjaxVeJson.md)
 14. [Çoklu Dil](tr/14-CokluDil.md)
 15. [Konsol, Zamanlanmış Görev ve Asenkron İşlem](tr/15-KonsolZamanlanmisVeAsenkron.md)
+
+## English
+
+1. [Running a Simple Code](en/1-RunningASimpleCode.md)
+2. [Installation and Settings](en/2-InstallationAndSettings.md)
+3. [Controller, View and Address](en/3-ControllerViewAndAddress.md)
+4. [Template Wizard and Masterpage](en/4-TemplateWizard.md)
+5. [Database: List, Insert, Update, Delete](en/5-Database.md)
+6. [Creating Tables and Migrations](en/6-TablesAndMigrations.md)
+7. [Using Models](en/7-UsingModels.md)
+8. [Forms, Validation and Security](en/8-FormsAndValidation.md)
+9. [User Login and Permissions](en/9-UserLoginAndPermissions.md)
+10. [Session, Cookie and Cache](en/10-SessionCookieAndCache.md)
+11. [File Upload, Excel and Images](en/11-FilesExcelAndImages.md)
+12. [Sending E-mail](en/12-SendingEmail.md)
+13. [Ajax and JSON](en/13-AjaxAndJson.md)
+14. [Multiple Languages](en/14-MultipleLanguages.md)
+15. [Console, Scheduled Tasks and Async](en/15-ConsoleCronAndAsync.md)
