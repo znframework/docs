@@ -24,7 +24,7 @@ Projects/Frontend/Controllers/Home.php
 ```
 
 ```php
-namespace Project\Controllers
+<?php namespace Project\Controllers;
 
 class Home extends Controller
 {
@@ -47,7 +47,7 @@ Projects/Frontend/Views/Home/main.wizard.php
  
 ### Erişim <a name="php-ve-html-iliskisi-erisim"></a>
 
-ZN Framework ilk olarak adres çubuğunda çalıştırıldığında ki bunun localhost olduğunu varsayarsak ön tanımlı açlış kontrolcüsü Home.php ve bu kontrolcünün çağırdığı Home/main.wizard.php görünümüdür. 
+ZN Framework ilk olarak adres çubuğunda çalıştırıldığında ki bunun localhost olduğunu varsayarsak ön tanımlı açılış kontrolcüsü Home.php ve bu kontrolcünün çağırdığı Home/main.wizard.php görünümüdür. 
 
 Yukarıdaki örneği çalıştırmak için adres çubuğuna aşağıdaki URL'yi yazınız.
 
@@ -78,7 +78,7 @@ Projects/Frontend/Controllers/Contact.php
 ```
 
 ```php
-namespace Project\Controllers
+<?php namespace Project\Controllers;
 
 class Contact extends Controller
 {
@@ -104,5 +104,5 @@ localhost/Contact
 ```
 
 > **Note**
-> Bir kontrolcünün ön tanımlı açlış yöntemi <b>main</b> olmasından dolayı adres çubuğunda belirtilmesine gerek yoktur.
+> Bir kontrolcünün ön tanımlı açılış yöntemi <b>main</b> olmasından dolayı adres çubuğunda belirtilmesine gerek yoktur.
 
